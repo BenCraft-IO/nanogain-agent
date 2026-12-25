@@ -8,7 +8,9 @@ Principle: LLM finds/explains; deterministic code decides; human/policy wallet e
 - Narrative/trend is one signal only; verify mint from primary source, fake engagement checks.
 - Small size, staged exits, pre-committed stop/trailing/time exit.
 - Fee/slippage/trade-count caps; overtrading destroys edge.
-- Paper first, journal every decision, weekly scorecard, strategy versioning.
+- Paper first, journal every decision with rationale, weekly scorecard, strategy versioning.
+- Strategy tournament: run competing sleeves in paper, promote only with enough sample; avoid survivorship bias.
+- Concentrate only on strongest verified signal within caps; never unattended leverage.
 - Telegram UX: paste mint -> audit card -> paper/confirm; limit/DCA/TP/SL/copy signals, wallet tracking, alerts.
 - No seed/private key in chat/repo/Telegram; isolated capped wallet/policy API only for autonomous mode.
 
