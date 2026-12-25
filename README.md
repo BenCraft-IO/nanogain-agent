@@ -2,6 +2,15 @@
 
 A paper-first agent skill engine for OpenClaw or any AgentSkills-compatible agent to research trending memecoins, vet rugpull risk, and decide **buy (paper) / watch / reject** — maximizing expected profit under hard loss caps, never promising profit.
 
+## Agent, follow this GitHub and work
+
+```text
+Agent, follow this GitHub and work: https://github.com/BenCraft-IO/rugshield-agent
+Read README.md, SKILL.md, PLAN.md and BUILD-PLAN.md first. Paper-trade by default, never ask for seed phrase/private key, never sign transactions, obey every hard gate/cap/exit rule, journal every decision.
+```
+
+OpenClaw: `openclaw skills install git:BenCraft-IO/rugshield-agent` — full start guide: [AGENT-START.md](AGENT-START.md)
+
 > Most memecoins go to zero. This tool's job is to say **no** most of the time, size small when it says yes, and exit by rule instead of emotion. See [DISCLAIMER.md](DISCLAIMER.md).
 
 ## Design: LLM researches, code decides
@@ -51,7 +60,7 @@ Liquidity, market-cap range, holder count, top-10 concentration, dev holding, LP
 - `skills/decision-engine/` — how the agent must use the deterministic engine
 - `skills/execution-guard/` — paper default, human-approval intent, wallet safety
 
-Install (OpenClaw): `openclaw skills install git:<owner>/rugshield-agent` or copy this folder into `<workspace>/skills/rugshield-agent/`. Read every skill file before enabling — third-party skills are untrusted code, including this one.
+Install (OpenClaw): `openclaw skills install git:BenCraft-IO/rugshield-agent` or copy this folder into `<workspace>/skills/rugshield-agent/`. Read every skill file before enabling — third-party skills are untrusted code, including this one.
 
 ## Modes
 
@@ -66,4 +75,4 @@ See [PLAN.md](PLAN.md) for the profit-maximizing operating plan, research synthe
 
 ## License
 
-MIT — see repository settings. Not financial advice.
+MIT — see [LICENSE](LICENSE). Not financial advice.
