@@ -11,6 +11,8 @@ Principle: LLM finds/explains; deterministic code decides; human/policy wallet e
 - Paper first, journal every decision with rationale, weekly scorecard, strategy versioning.
 - Strategy tournament: run competing sleeves in paper, promote only with enough sample; avoid survivorship bias.
 - Concentrate only on strongest verified signal within caps; never unattended leverage.
+- Core/satellite sizing: most capital stays safe/core, small satellite for memecoin risk; no-trade is a valid position.
+- Autonomous keys, if ever used: trade-only, no withdrawal, segregated capped account, kill switch.
 - Telegram UX: paste mint -> audit card -> paper/confirm; limit/DCA/TP/SL/copy signals, wallet tracking, alerts.
 - No seed/private key in chat/repo/Telegram; isolated capped wallet/policy API only for autonomous mode.
 
