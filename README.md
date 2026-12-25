@@ -71,7 +71,7 @@ Install (OpenClaw): `openclaw skills install git:BenCraft-IO/rugshield-agent` or
 
 ## Plan
 
-See [PLAN.md](PLAN.md) for the profit-maximizing operating plan, research synthesis, and roadmap.
+See [BOT-SPEC.md](BOT-SPEC.md) for Telegram bot design. See [PLAN.md](PLAN.md) for the profit-maximizing operating plan, research synthesis, and roadmap.
 
 ## License
 

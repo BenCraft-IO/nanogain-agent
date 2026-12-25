@@ -21,7 +21,7 @@ Principle: LLM finds/explains; deterministic code decides; human/policy wallet e
 2. Trend scanner: X/Telegram/web/DexScreener, source scoring, duplicate/impersonation detection, ranked candidates with evidence timestamps.
 3. Decision v2: calibrated score from paper outcomes, expected-value estimate, correlation/open-position limits, cooldown after losses.
 4. Paper arena: multiple strategy sleeves, replay/backtest on snapshots, fee/slippage model, 30-50+ decisions before live discussion.
-5. Telegram bot: /scan /trending /paper /positions /pnl /settings /kill; workers for alerts, limit/TP/SL/trailing, wallet tracking, copy signals.
+5. Telegram bot (see `BOT-SPEC.md`): instant buy/sell, Trading/Open Orders lists, Refresh button, price-drop/up alerts, Solana+BSC+Base+TON/GRAM; /scan /trending /paper /positions /pnl /settings /kill; workers for alerts, limit/TP/SL/trailing, wallet tracking, copy signals.
 6. Human-approved execution: unsigned intent/deep link, confirm card with route/fees/impact, user signs.
 7. Optional capped autonomous: policy wallet, per-trade/daily caps in server code, venue allowlist, kill switch, audit log, KMS/HSM secrets, withdrawal limits.
 8. Reliability: idempotency, tx confirmation/retry limits, RPC failover, queue workers, Postgres/Redis, monitoring, backups, failure drills, security review.
