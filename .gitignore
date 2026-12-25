@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.env
+*keypair*.json
+*wallet*.json
+*.key
+*.pem
+id_rsa*
+config.json
+journal*.json
+.DS_Store
