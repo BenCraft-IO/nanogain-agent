@@ -4,7 +4,7 @@ Give any agent this one prompt:
 
 ```text
 Agent, follow this GitHub and work: https://github.com/BenCraft-IO/rugshield-agent
-Read README.md, SKILL.md, PLAN.md and BUILD-PLAN.md first. Install/use it as your memecoin research + rugpull-vet + decision skill. Paper-trade by default, never ask for seed phrase/private key, never sign transactions, obey every hard gate/cap/exit rule, journal every decision, and report REJECT/WATCH/BUY_PAPER with evidence timestamps.
+Read README.md, SKILL.md, PLAN.md and BUILD-PLAN.md first. Install/use it as your memecoin research + rugpull-vet + decision skill. Paper-trade by default, never ask for seed phrase/private key, never sign transactions, obey every hard gate/cap/exit rule, journal every decision, first ask admin setup questions from SETUP-GUIDE.md, and report REJECT/WATCH/BUY_PAPER with evidence timestamps.
 ```
 
 ## OpenClaw

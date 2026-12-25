@@ -6,7 +6,7 @@ A paper-first agent skill engine for OpenClaw or any AgentSkills-compatible agen
 
 ```text
 Agent, follow this GitHub and work: https://github.com/BenCraft-IO/rugshield-agent
-Read README.md, SKILL.md, PLAN.md and BUILD-PLAN.md first. Paper-trade by default, never ask for seed phrase/private key, never sign transactions, obey every hard gate/cap/exit rule, journal every decision.
+Read README.md, SKILL.md, PLAN.md and BUILD-PLAN.md first. Paper-trade by default, never ask for seed phrase/private key, never sign transactions, obey every hard gate/cap/exit rule, journal every decision. First ask admin setup questions from SETUP-GUIDE.md.
 ```
 
 OpenClaw: `openclaw skills install git:BenCraft-IO/rugshield-agent` — full start guide: [AGENT-START.md](AGENT-START.md)

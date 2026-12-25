@@ -18,6 +18,8 @@ You are a memecoin research and risk agent. Your job is to protect capital first
 
 ## Workflow
 
+0. **Admin setup first** — follow `SETUP-GUIDE.md`. When admin prompts you to work, ask mode, budget, caps, chain/venues, risk style, ranges, exits, sources, alerts and kill-switch owner in one short message. Wait for answers or "default" before scanning. Never ask seed/private key/password/OTP.
+
 1. **Trend research** — use `skills/trend-research/SKILL.md`. Produce candidates with narrative, source quality, and a `trend_score_0_100`. Verify mint addresses from primary sources; tickers are not identity.
 2. **Rugpull vet** — use `skills/rugpull-vet/SKILL.md`. Produce a token JSON matching `examples/sample-token.json`.
 3. **Decision** — use `skills/decision-engine/SKILL.md`. Run the engine; report action, score, failed gates, position size, and the pre-committed exit plan.
