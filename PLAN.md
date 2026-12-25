@@ -2,13 +2,13 @@
 
 Goal: **maximize expected profit under hard loss caps.** No guarantee; most memecoins fail, so the edge is selection + sizing + exits + fees discipline, not prediction magic.
 
-## What the research taught us (`research/`)
+## Best inputs kept
 
-1. **DexScreener method video:** filter new pairs → vet (RugCheck, holders, liquidity, socials) → small entries → staged exits at market-cap milestones. Filters make a watchlist, not a safety proof.
-2. **Persona-agent video:** an OpenClaw "Alex Becker" agent picked tokens by narrative with no scoring formula, no sell/stop/rugpull rules, no key safeguards, no verified results. Lesson: narrative/persona is *one signal*, never the decision.
-3. **$10k overnight OpenClaw video:** free-form agent strategy → 90 trades, $1,000 sleeve ≈ −97%, fees ate the account; the $10k sleeve made +$23. Creator's own fix: feed bots a preselected human strategy. Lesson: deterministic rules, trade-count and fee caps, isolated capped wallet, kill switch.
-4. **OpenClaw skill ecosystem:** many trading skills demand a local wallet secret and can bypass their own gates in "full AI control" mode; security scans flag remote-script execution and credential risks. Safer pattern: scoped policy wallet / human-approved unsigned intent, paper first, audit log.
-5. **Tournament reality:** pump.fun's Christmas Comp paid 30 of 50,000+ entrants; top-30 cutoff ≈ $20k PnL on a $10k scoring balance. Big earners use big capital, speed, and attention (callout/creator/referral fees). A small account cannot copy size — it can copy risk management and build audience/trust.
+- Filter new pairs, then vet liquidity/holders/authorities/LP/sellability/socials; filters make a watchlist, not safety proof.
+- Narrative/trend is one signal, never the decision.
+- Deterministic rules, small size, staged exits, fee/trade-count caps, kill switch.
+- Paper first, journal everything, measure before live money.
+- See `BUILD-PLAN.md` for the strong-agent roadmap.
 
 ## The engine
 

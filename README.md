@@ -6,7 +6,7 @@ A paper-first agent skill engine for OpenClaw or any AgentSkills-compatible agen
 
 ## Design: LLM researches, code decides
 
-Research behind this project (see `research/`) showed the same failure pattern again and again: agents given free-form strategy and wallet keys overtrade, pay huge fees, and lose most of the sleeve (one overnight OpenClaw test lost ~97% of a $1,000 sleeve in 70 trades). Persona agents and influencer-mention auto-buys had no reproducible rules or safety checks at all.
+Design rule: agents given free-form strategy and wallet keys overtrade and pay huge fees. RugShield keeps narrative as one signal and puts deterministic gates, caps and exits in code.
 
 So rugshield-agent splits the job:
 
